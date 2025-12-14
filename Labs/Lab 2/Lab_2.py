@@ -1,6 +1,5 @@
 #Lab 2 (part 1)
 #student name: Joshan Gill
-#student number: 70794755
 
 from __future__ import annotations  #helps with type hints
 from tkinter import *

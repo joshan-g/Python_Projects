@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+downloads/
+lib/
+lib64/
+parts/
+var/
+pip-wheel-metadata/
+
+# Unit test / coverage reports
+.cache
+*.cover
+*.py,cover
+.pytest_cache/
+
+# pyenv
+.python-version

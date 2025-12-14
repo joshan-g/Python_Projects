@@ -1,5 +1,4 @@
 #student name: Joshan Gill
-#student number: 70794755
 
 import multiprocessing as mp
 
